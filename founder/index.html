@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDYgNzYwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9InN1biIgeDE9IjEiIHkxPSIwIiB4Mj0iLjE4IiB5Mj0iLjg4Ij48c3RvcCBzdG9wLWNvbG9yPSIjZmZiZDg1Ii8+PHN0b3Agb2Zmc2V0PSIuNTIiIHN0b3AtY29sb3I9IiNmMTZhMzYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNkYjM5MmIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48ZyBmaWxsPSJ1cmwoI3N1bikiPjxwYXRoIGQ9Ik0xNyA0SDQyM0EzNzcgMzc2IDAgMCAxIDQzOCA3NTVRNDI1IDc1NSA0MjUgNzQyVjU1M1E0MjUgNTQ0IDQzNCA1MzhDNTgwIDQ3MiA1ODQgMjUxIDQwNCAyMTRIMjcyUTI1OSAyMTQgMjU5IDIyN1YyOTFRMjU5IDMwNSAyNDYgMzA1SDE3UTMgMzA1IDMgMjkxVjE4UTMgNCAxNyA0WiIvPjwvZz48ZyBmaWxsPSIjZGEzZjMyIj48cGF0aCBkPSJNMTQgMzc0SDMzNFEzNDUgMzc0IDM0NSAzODVWNzQ0UTM0NSA3NTUgMzM0IDc1NUgyODlRMjc4IDc1NSAyNzggNzQ0VjQ1MVEyNzggNDQxIDI2OCA0NDFIMTRRMyA0NDEgMyA0MzBWMzg1UTMgMzc0IDE0IDM3NFpNMTQgNTA3SDIyMFEyMzEgNTA3IDIzMSA1MThWNzQ0UTIzMSA3NTUgMjIwIDc1NUgxNzVRMTY0IDc1NSAxNjQgNzQ0VjU4NFExNjQgNTc0IDE1NCA1NzRIMTRRMyA1NzQgMyA1NjNWNTE4UTMgNTA3IDE0IDUwN1oiLz48L2c+PC9zdmc+">
 <meta name="theme-color" content="#040407">
-<meta name="description" content="新客多智能｜超级创始人 · AI 经营力实战课。面向美容、美发、美甲、养生头疗经营者的两天课程行程与互动体验。">
+<meta name="description" content="新客多智能｜超级创始人 · AI 经营力实战课。一个人的智慧，整个企业的生产力。面向美容、美发、美甲、养生头疗经营者的两天课程与互动体验。">
 <meta name="referrer" content="no-referrer">
 <title>超级创始人 · AI 经营力实战课｜两天课程行程</title>
 <style>:root{color-scheme:dark;--bg:#050508;--fg:#f7f7fc;--muted:#aaaab8;--line:#ffffff20;--ease:cubic-bezier(.2,.72,.24,1);--header:74px;--w:min(84%,1280px)}
@@ -483,6 +483,56 @@ dialog[open]{animation:enter .35s var(--ease)}
  #movie-content{margin:12px 0 0}
 }
 
+/* 创始人的四项能力 */
+#days .session{background:radial-gradient(ellipse 72% 64% at 94% 0%,rgba(var(--rgb),.16),transparent),linear-gradient(140deg,#141419,#0c0c12)}
+.session .stage{top:0;right:1%;width:27%;max-width:168px}
+.session.m2 .stage{width:22%;max-width:145px}
+.session .slogan,.demo-lead{color:rgb(var(--rgb));line-height:1.52;letter-spacing:-.02em;text-wrap:balance;font-weight:580}
+.session .slogan{font-size:clamp(1.12rem,1.52vw,1.5rem);margin:23px 0 0;min-height:0}
+.session .value{font-size:clamp(1rem,1.12vw,1.18rem);line-height:1.78;letter-spacing:.01em;text-wrap:pretty;color:#cccdd9;margin:12px 0 26px}
+.session .hair{width:100%;height:1px;background:var(--line);position:relative;margin-top:auto}
+.hair:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(var(--rgb),.1),rgba(var(--rgb),.8),transparent);transform-origin:left;transform:scaleX(0);transition:transform .7s var(--ease)}
+.session .open{margin-top:18px;font-size:clamp(1.04rem,1.18vw,1.25rem)}
+.demo-lead{font-size:1.13rem;margin-bottom:13px}
+.classroom{margin-top:18px;color:#c7c7d5;font-size:1rem}
+.classroom summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:.6em;width:fit-content}
+.classroom summary::-webkit-details-marker{display:none}
+.classroom summary:before{content:"+";font-size:1.17em;color:rgb(var(--rgb))}
+.classroom[open] summary:before{content:"−"}
+.classroom dl{margin:16px 0 0;padding:16px 0 0;line-height:1.6;gap:10px 16px}
+#movie-content .tour-task{color:rgb(var(--rgb));font-weight:500;text-wrap:balance}
+.end h2{text-wrap:balance}
+.end h2, .end p{word-break:keep-all}
+.end p{word-break:normal}
+.session:focus-within .hair:after{transform:scaleX(1)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .session:hover .hair:after{transform:scaleX(1)}
+ .session .slogan{transition:color .4s,text-shadow .48s}
+ .session:hover .slogan{color:color-mix(in srgb,rgb(var(--rgb)) 82%,white);text-shadow:0 0 25px rgba(var(--rgb),.23)}
+}
+@media(min-width:961px) and (max-height:800px){
+ .session .slogan{margin-top:17px}
+ .session .value{margin:9px 0 18px;line-height:1.65}
+ .session .open{margin-top:13px}
+ #days{padding-top:22px}
+ #days .day:not(.second){margin-top:20px}
+}
+@media(max-width:1100px){.session .stage{width:26%}.session.m2 .stage{width:21%}}
+@media(max-width:760px){
+ .session .stage{width:28%;max-width:118px}
+ .session.m2 .stage{width:21%;max-width:99px}
+ .session .slogan{margin-top:17px;font-size:1.18rem}
+ .session .value{line-height:1.73;margin:11px 0 20px}
+ .session .open{margin-top:14px}
+ .end h2{font-size:clamp(1.72rem,7.25vw,2.3rem)}
+ #demo .inner{padding:24px 19px}
+ .demo-lead{font-size:1.08rem}
+ #demo .close{right:14px;top:14px}
+ .classroom dl{grid-template-columns:1fr;gap:4px}
+ .classroom dd{margin-bottom:8px}
+}
+@media(max-width:375px){.session .slogan{font-size:1.12rem}#demo .tag{gap:5px;font-size:.78rem}}
+
  dialog:not([open]){display:none}
  dialog[data-legacy][open]{display:block;position:fixed;top:0;bottom:0;left:0;right:0;z-index:500;overflow:auto;box-shadow:0 0 0 110vmax #030308ed}
  html.in-modal{overflow:hidden}
@@ -544,41 +594,45 @@ dialog[open]{animation:enter .35s var(--ease)}
 <div><p class="kicker">PROGRAM</p><h2>两天行程</h2></div>
 <button class="outline" data-save><svg class="ic" aria-hidden="true"><use href="#i-save"/></svg>保存行程图</button>
 </div>
-<p class="summary">为美容、美发、美甲、养生头疗的经营者设计。<br>带上一个真实问题，跟着现场演示，把自己的第一版方案做出来。</p>
+<p class="summary">为美容、美发、美甲、养生头疗的经营者设计。<br>从一个真实问题出发，选一个方向，带走一份能继续用的初稿。</p>
 <div class="day">
 <h3><span>DAY 01</span>从个人经验，到团队执行</h3>
 <div class="pair"><article class="session m0 glow" id="session0">
     <div class="stage"><img class="art" alt="" draggable="false" data-image="1"></div>
-    <div class="meta"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>上午 <span></span> 智慧</div>
+    <div class="meta"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>上午 <span></span> 放大你的智慧</div>
     <h4>第二大脑</h4>
-    <p class="slogan">让 AI 记住你做决定的理由。</p>
-    <dl><dt>现场演示</dt><dd>同一句提问，加上你的会议纪要，看看 AI 的回答变了多少。</dd><dt>动手练习</dt><dd>挑一次重要决定，记下依据和适用范围。遇到新旧说法冲突，由你确认更新。</dd></dl>
-    <button class="open" data-demo="0">对比两种回答 <span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span></button>
+    <p class="slogan">先喂给它，再让它带你走。</p>
+    <p class="value">把你多年的知识、经验与判断，沉淀成随时可调用的智慧资产。让 AI 越来越懂你，甚至反过来启发你、突破你的认知局限。</p>
+    <div class="hair"></div>
+    <button class="open" data-demo="0">体验两种回答 <span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span></button>
     </article><article class="session m1 glow" id="session1">
     <div class="stage"><img class="art" alt="" draggable="false" data-image="2"></div>
-    <div class="meta"><svg class="ic" aria-hidden="true"><use href="#i-pm"/></svg>下午 <span></span> 效率</div>
+    <div class="meta"><svg class="ic" aria-hidden="true"><use href="#i-pm"/></svg>下午 <span></span> 放大你的效率</div>
     <h4>AI 工作台</h4>
-    <p class="slogan">把一句「抓紧办」变成可复查的任务。</p>
-    <dl><dt>现场演示</dt><dd>从模拟看板找出落后的目标。试两种人员安排，看进度怎样变化。</dd><dt>动手练习</dt><dd>把一个目标拆成任务，写清负责人、完成时间和验收标准。</dd></dl>
-    <button class="open" data-demo="1">试一次调度 <span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span></button>
+    <p class="slogan">让你用最少的精力，掌握整个公司的运转。</p>
+    <p class="value">一张看板看清全局，一句话调动团队。从目标、执行到结果，让每一个决定都能追踪到底。</p>
+    <div class="hair"></div>
+    <button class="open" data-demo="1">试一次团队调度 <span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span></button>
     </article></div>
 </div>
 <div class="day second">
 <h3><span>DAY 02</span>从内容表达，到经营判断</h3>
 <div class="pair"><article class="session m2 glow" id="session2">
     <div class="stage"><img class="art" alt="" draggable="false" data-image="3"></div>
-    <div class="meta"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>上午 <span></span> 影响力</div>
+    <div class="meta"><svg class="ic" aria-hidden="true"><use href="#i-sun"/></svg>上午 <span></span> 放大你的影响力</div>
     <h4>AI 自媒体 IP 打造</h4>
-    <p class="slogan">把你的专业，讲成别人记得住的观点。</p>
-    <dl><dt>现场演示</dt><dd>同一个专业判断，换成顾客提问或创始人自述，听听哪种开场更像你。</dd><dt>动手练习</dt><dd>选一个你愿意反复讲的观点，用自己的语气写出第一段口播。</dd></dl>
+    <p class="slogan">让顾客还没走进你的店，就已经有了选择你的理由。</p>
+    <p class="value">用 AI 挖掘你的独特价值，把你的专业、经历和观点，转化为持续输出的内容，建立属于你的个人品牌与客户信任。</p>
+    <div class="hair"></div>
     <button class="open" data-demo="2">试两种口播开场 <span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span></button>
     </article><article class="session m3 glow" id="session3">
     <div class="stage"><img class="art" alt="" draggable="false" data-image="4"></div>
-    <div class="meta"><svg class="ic" aria-hidden="true"><use href="#i-pm"/></svg>下午 <span></span> 经营能力</div>
+    <div class="meta"><svg class="ic" aria-hidden="true"><use href="#i-pm"/></svg>下午 <span></span> 放大你的经营能力</div>
     <h4>AI 智能经营</h4>
-    <p class="slogan">看清数字的变化，再决定下一步。</p>
-    <dl><dt>现场演示</dt><dd>面对一份周报，分清是咨询少了，还是咨询后预约的人少了。</dd><dt>动手练习</dt><dd>挑一个经营指标，提出一个能验证的原因，安排下一次复查。</dd></dl>
-    <button class="open" data-demo="3">读一份经营周报 <span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span></button>
+    <p class="slogan">先用数字看清经营，再用 AI 改进经营。</p>
+    <p class="value">用医学式经营给企业做体检，找到经营问题背后的原因，制定改善方案，持续复查效果，让每一次经营决策更有依据。</p>
+    <div class="hair"></div>
+    <button class="open" data-demo="3">做一次经营体检 <span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></span></button>
     </article></div>
 </div>
 </section>
@@ -592,7 +646,7 @@ dialog[open]{animation:enter .35s var(--ease)}
 </div>
 <div class="end">
 <img class="art" data-image="x" alt="" draggable="false">
-<h2>企业 AI 化，从创始人开始。</h2>
+<h2>一个人的智慧，<wbr>整个企业的生产力。</h2>
 <p>课前，选一份你常用的资料，去掉姓名、电话等隐私信息。<br>课后，先在一件小事上试用，再带团队一起做。</p>
 <div class="actions"><button class="solid" data-save><svg class="ic" aria-hidden="true"><use href="#i-save"/></svg>保存行程图</button><button class="watch" data-tour><span><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></span>播放课程导览</button></div>
 </div>
@@ -789,7 +843,7 @@ void main(){
 </script>
 <script>
 'use strict';
-const course=[{"time": "上午", "name": "第二大脑", "power": "智慧", "lead": "让 AI 记住你做决定的理由。", "show": "同一句提问，加上你的会议纪要，看看 AI 的回答变了多少。", "do": "挑一次重要决定，记下依据和适用范围。遇到新旧说法冲突，由你确认更新。", "launch": "对比两种回答", "want": "想让 AI 更懂我", "piece": "一张决策记录卡", "short": "决策记录卡", "question": "你花了几年才想明白的事，为什么每次都要从头告诉 AI？", "sample": [["这次的决定", "下次复盘会，先追踪上一次没落实的事。"], ["当时的依据", "上次定了四件事，有三件没写负责人和期限。"], ["以后怎么用", "生成会议提纲时，先列出这三件事，再逐项确认谁来做、哪天交、怎么验。"]], "week": "下次开会前，把这张卡交给 AI，检查提纲有没有沿用你的判断。", "prompt": "请把下面这份脱敏纪要整理成一张决策记录卡。分开列出已经确认的决定、判断依据、适用范围和仍需确认的问题。发现新旧口径冲突时，先引用原话问我，等我确认后再更新。最后，按确认的决定给出下次会议的三项议程。"}, {"time": "下午", "name": "AI 工作台", "power": "效率", "lead": "把一句「抓紧办」变成可复查的任务。", "show": "从模拟看板找出落后的目标。试两种人员安排，看进度怎样变化。", "do": "把一个目标拆成任务，写清负责人、完成时间和验收标准。", "launch": "试一次调度", "want": "想让团队接得住", "piece": "一份团队任务单", "short": "团队任务单", "question": "一件事交代下去，到了晚上，你怎么知道结果？", "sample": [["任务目标", "今天补查 8 项资料，先处理信息齐全的记录。"], ["负责人和时间", "运营负责人协调支援，今天 18 点前回传结果。"], ["怎么验收", "逐条附上检查记录。只把有回执的项目计入进度，未完成的注明原因。"]], "week": "选一件真任务，第二天拿回执对照任务单，看看哪句交代还不够明确。", "prompt": "请将下面这段工作安排改成一张团队任务单，列出任务目标、负责人、截止时间、完成标准、回执和复查时间。凡是我没给的信息都写「待确认」。最后指出最容易让团队产生歧义的一句话，并向我提问。"}, {"time": "上午", "name": "AI 自媒体 IP 打造", "power": "影响力", "lead": "把你的专业，讲成别人记得住的观点。", "show": "同一个专业判断，换成顾客提问或创始人自述，听听哪种开场更像你。", "do": "选一个你愿意反复讲的观点，用自己的语气写出第一段口播。", "launch": "试两种口播开场", "want": "想讲出自己的风格", "piece": "一段创始人口播稿", "short": "创始人口播稿", "question": "把名字遮住，顾客还能听出这段话是你说的吗？", "sample": [["开场", "顾客问我，为什么不直接推荐店里最贵的方案？"], ["我的判断", "我会先问两个问题。你最想解决什么？你平时愿意花多少时间坚持？"], ["收尾", "适合你的方案，得先放得进你的生活。下次做选择，你也可以先问问自己这两句。"]], "week": "用手机试录一遍。凡是自己平时不会说的话，换成自己的说法再录一次。", "prompt": "我是一名美业创始人。请根据我接下来提供的真实观点，先问我一个顾客常问的问题，再写一段约 30 秒的口播。保留我惯用的词，按「开场、我的判断、收尾」组织。分别给出顾客提问和创始人自述两种开场。不要编造经历或效果。"}, {"time": "下午", "name": "AI 智能经营", "power": "经营能力", "lead": "看清数字的变化，再决定下一步。", "show": "面对一份周报，分清是咨询少了，还是咨询后预约的人少了。", "do": "挑一个经营指标，提出一个能验证的原因，安排下一次复查。", "launch": "读一份经营周报", "want": "想看清经营问题", "piece": "一页经营复盘表", "short": "经营复盘表", "question": "预约数少了，该先做推广，还是先看看咨询记录？", "sample": [["看到的变化", "两周各有 100 人咨询，预约人数从 40 人降到 30 人。"], ["还要核实", "可能是可约时段不合适。先抽看未预约的咨询记录，再作判断。"], ["下一步", "本周记录未预约原因，下周对比同口径的预约率和各类原因占比。"]], "week": "下周用相同口径再算一次，保留有效动作，把没验证的推测继续标作待核实。", "prompt": "请对比我提供的两期脱敏经营数据，先核对周期、统计口径和分母。把结果分成已知事实、尚待验证的原因、下一步行动三部分。给出一个低成本的验证办法和复查指标。数据不足时先问我，不要直接下结论。"}];
+const course=[{"time": "上午", "name": "第二大脑", "power": "智慧", "lead": "先喂给它，再让它带你走。", "show": "同一个问题，让 AI 先按你的经验回答，再追问这次有什么不同。", "do": "写下一个决定和背后的理由，标明什么时候适用，什么时候要重新判断。", "launch": "体验两种回答", "want": "想让 AI 更懂我", "piece": "一张决策记录卡", "short": "决策记录卡", "question": "过去帮你做对的经验，今天还适用吗？", "sample": [["我的决定", "第一次做新项目，先小范围试一周，再决定是否扩大。"], ["为什么", "上一次直接推开，顾客反馈很好，但团队高峰期接待不过来。"], ["何时重新判断", "如果这次高峰期人手充足，原来的限制还需要保留吗？请 AI 列出需要核实的条件，由我确认。"]], "week": "下次做相似的决定前，让 AI 调出这条经验，对照新情况列出差异。你确认后，再把新结论补回知识库。", "prompt": "请将我提供的脱敏经验整理成决策记录卡，写清当时的决定、依据和适用条件。遇到相似的新问题，先按我的标准提出一个方案，再问我一个最可能改变结论的问题。缺资料时标明缺口，等我确认后再建议如何更新知识库。", "desc": "把你多年的知识、经验与判断，沉淀成随时可调用的智慧资产。让 AI 越来越懂你，甚至反过来启发你、突破你的认知局限。", "benefit": "让一个人的智慧持续积累、不断进化"}, {"time": "下午", "name": "AI 工作台", "power": "效率", "lead": "让你用最少的精力，掌握整个公司的运转。", "show": "面对同一个进度缺口，试两种调度方式，看团队能否赶上目标。", "do": "把一句安排变成任务单，明确谁负责、何时交、怎么验收。", "launch": "试一次团队调度", "want": "想让团队接得住", "piece": "一份团队任务单", "short": "团队任务单", "question": "一件事交代下去，到了晚上，你怎么知道结果？", "sample": [["任务目标", "今天补查 8 项资料，先处理信息齐全的记录。"], ["负责人和时间", "运营负责人协调支援，今天 18 点前回传结果。"], ["怎么验收", "每一项都要有完整、合格的记录。只把验收通过的计入进度，未通过的说明原因。"]], "week": "选一件真任务，第二天拿回执对照任务单，看看哪句交代还不够明确。", "prompt": "请将下面这段工作安排改成一张团队任务单，列出任务目标、负责人、截止时间、完成标准、回执和复查时间。凡是我没给的信息都写「待确认」。最后指出最容易让团队产生歧义的一句话，并向我提问。", "desc": "一张看板看清全局，一句话调动团队。从目标、执行到结果，让每一个决定都能追踪到底。", "benefit": "让一个人有能力管理更大的团队"}, {"time": "上午", "name": "AI 自媒体 IP 打造", "power": "影响力", "lead": "让顾客还没走进你的店，就已经有了选择你的理由。", "show": "用两种开场讲同一个观点，看看哪一种能让顾客听出你的不同。", "do": "选一个你坚持的专业判断，用自己的语气写一段口播。", "launch": "试两种口播开场", "want": "想讲出自己的风格", "piece": "一段创始人口播稿", "short": "创始人口播稿", "question": "把名字遮住，顾客还能听出这段话是你说的吗？", "sample": [["开场", "顾客问我，为什么不直接推荐店里最贵的方案？"], ["我的判断", "我会先问两个问题。你最想解决什么？你平时愿意花多少时间坚持？"], ["收尾", "适合你的方案，得先放得进你的生活。下次做选择，你也可以先问问自己这两句。"]], "week": "用手机试录一遍。凡是自己平时不会说的话，换成自己的说法再录一次。", "prompt": "我是一名美业创始人。请根据我接下来提供的真实观点，先问我一个顾客常问的问题，再写一段约 30 秒的口播。保留我惯用的词，按「开场、我的判断、收尾」组织。分别给出顾客提问和创始人自述两种开场。不要编造经历或效果。", "desc": "用 AI 挖掘你的独特价值，把你的专业、经历和观点，转化为持续输出的内容，建立属于你的个人品牌与客户信任。", "benefit": "让一个人的影响力突破时间和空间"}, {"time": "下午", "name": "AI 智能经营", "power": "经营能力", "lead": "先用数字看清经营，再用 AI 改进经营。", "show": "预约少了，先查咨询量还是预约率？用两周数据做一次经营诊断。", "do": "选一项指标，列出待验证的原因、准备采取的行动和复查标准。", "launch": "做一次经营体检", "want": "想看清经营问题", "piece": "一页经营复盘表", "short": "经营复盘表", "question": "预约数少了，该先做推广，还是先看看咨询记录？", "sample": [["看到的变化", "两周各有 100 人咨询，预约人数从 40 人降到 30 人。"], ["还要核实", "可能是可约时段不合适。先抽看未预约的咨询记录，再作判断。"], ["下一步", "本周记录未预约原因。若主要是时段冲突，试调部分时段，下周按同一口径复查预约率和未约原因。"]], "week": "下周用相同口径再算一次，保留有效动作，把没验证的推测继续标作待核实。", "prompt": "请对比我提供的两期脱敏经营数据，先核对周期、统计口径和分母。把结果分成已知事实、尚待验证的原因、下一步行动三部分。给出一个低成本的验证办法和复查指标。数据不足时先问我，不要直接下结论。", "desc": "用医学式经营给企业做体检，找到经营问题背后的原因，制定改善方案，持续复查效果，让每一次经营决策更有依据。", "benefit": "让一家企业从经验经营走向智能经营"}];
 const $=(s,p=document)=>p.querySelector(s), $$=(s,p=document)=>Array.from(p.querySelectorAll(s));
 const icon=n=>'<svg class="ic" aria-hidden="true"><use href="#i-'+n+'"/></svg>';
 const img=n=>$('[data-id="'+n+'"]').src;
@@ -977,26 +1031,26 @@ $$('[data-save]').forEach(el=>el.onclick=()=>{
  if(!$('#poster-img').getAttribute('src'))$('#poster-img').src=$('.poster-top a').href;
  show(poster);
 });
-function tag(i){return '<div class="tag"><b>DAY 0'+(i<2?1:2)+'</b><i></i>'+course[i].time+'<i></i>'+course[i].power+'</div>'}
+function tag(i){return '<div class="tag"><b>DAY 0'+(i<2?1:2)+'</b><i></i>'+course[i].time+'<i></i>放大你的'+course[i].power+'</div>'}
 function animateText(el){
  if(!reduce.matches&&typeof el.animate==='function')el.animate([{opacity:.25,transform:'translateY(6px)'},{opacity:1,transform:'translateY(0)'}],{duration:350,easing:'ease-out'})
 }
 // 四个独立的本地互动示例。无需提交资料或访问任何网络服务。
 const trials=[
  {
-  ask:'同一个问题，「帮我拟一份下周复盘会的开场白。」',
-  options:['只给一句提问','加入上次纪要'],
+  ask:'新项目准备上线，要不要像上次一样，先试一周？',
+  options:['只问 AI','带上我的经验再问'],
   answers:[
-   ['AI 的回答','大家好。今天我们先回顾上周的工作，讨论遇到的困难，再确定下一步计划。','换成另一家公司，这段话也说得通。试试加入上次纪要。'],
-   ['AI 参考了上次的四项决定','上次定了四件事，有三件还没写负责人和期限。今天先把这三件事说清楚。谁来做？什么时候交？怎么验收？','上次的记录改变了这次的议程。接下来，你可以让 AI 标出资料里的矛盾，等你确认后再更新。']
+   ['常规建议','建议先小范围试一周，收集顾客反馈，再决定是否扩大。','这是一种通用做法。上次为什么试一周？把当时的判断交给 AI，再问一次。'],
+   ['AI 从你的决策记录里发现了一个关键条件','上次试一周，是因为高峰期人手不足。这次团队已经扩充，如果高峰期也能接得住，还需要等满一周吗？','先核对排班和接待能力。由你决定是否调整试行期，把这次的条件和理由补回知识库。']
   ]
  },
  {
   ask:'本月 30 天，今天是第 20 天。100 项巡检已完成 60 项。按时间进度，今天至少要到 67 项。你会怎样安排？',
   options:['组内补查 4 项','跨组补查 8 项'],
   answers:[
-   ['组内处理，仍差 3 项','原有 60 项，加上组内回传的 4 项，合计 64 项。','确认剩下的 3 项由谁补、何时交，再约一个复查时间。'],
-   ['跨组支援，超过当日目标 1 项','原有 60 项，加上支援组回传的 8 项，合计 68 项。','进度赶上了。还要复查支援组的原有任务，确认调人没有造成新的延误。']
+   ['组内处理，仍差 3 项','原有 60 项，加上组内验收通过的 4 项，合计 64 项。','确认剩下的 3 项由谁补、何时交，再约一个复查时间。'],
+   ['跨组支援，超过当日目标 1 项','原有 60 项，加上跨组验收通过的 8 项，合计 68 项。','进度赶上了。还要复查支援组的原有任务，确认调人没有造成新的延误。']
   ]
  },
  {
@@ -1012,7 +1066,7 @@ const trials=[
   options:['咨询人数','咨询后的预约率'],
   answers:[
    ['两周都是 100 人','咨询总量没有下降，预约人数却少了 10 人。仅凭这两项数据，无法判断加大推广能否解决问题。','接着对比两周咨询后预约的人数占比，找出变化发生在哪一步。'],
-   ['预约率从 40% 降到 30%','同样有 100 人咨询，这周预约率下降了 10 个百分点。原因还不能确定。','先抽查未预约的记录，看看时段冲突是否变多，再决定要不要调整可约时间。']
+   ['预约率从 40% 降到 30%','同样有 100 人咨询，这周预约率下降了 10 个百分点。原因还不能确定。','抽查未预约记录。若冲突集中在晚间，试增晚间时段一周，再对比预约率和时段冲突次数。']
   ]
  }
 ];
@@ -1020,7 +1074,7 @@ let currentTrial=0;
 function openDemo(i){
  const item=trials[i],c=course[i];currentTrial=i;
  demo.className='m'+i;
- $('#demo-main').innerHTML=tag(i)+'<h2 id="demo-title">'+c.name+'</h2><p class="ask">'+item.ask+'</p><div class="select" role="group" aria-label="选择示例">'+item.options.map((v,n)=>'<button data-n="'+n+'">'+v+'</button>').join('')+'</div><div class="result" aria-live="polite"></div>';
+ $('#demo-main').innerHTML=tag(i)+'<h2 id="demo-title">'+c.name+'</h2><p class="demo-lead">'+c.lead+'</p><p class="ask">'+item.ask+'</p><div class="select" role="group" aria-label="选择示例">'+item.options.map((v,n)=>'<button data-n="'+n+'">'+v+'</button>').join('')+'</div><div class="result" aria-live="polite"></div><details class="classroom"><summary>现场演示与动手练习</summary><dl><dt>现场演示</dt><dd>'+c.show+'</dd><dt>动手练习</dt><dd>'+c.do+'</dd></dl></details>';
  const opts=$$('.select button',demo);
  function answer(n){
   const [title,main,note]=item.answers[n];
@@ -1062,8 +1116,8 @@ choose(0);$$('[data-pick]').forEach(el=>el.onclick=()=>choose(+el.dataset.pick))
 // 片段进度按实际可见时间计算。导览可停留在任意章节。
 const shots=[
  ['超级创始人','AI 经营力实战课<br>企业 AI 化，从创始人开始。','x',5100],
- ...course.map((c,i)=>[c.name,c.question,i+1,7600]),
- ['带一个问题来。<br>带一份初稿回去。','选一个方向，亲手完成第一版。<br>回到团队，用实际结果继续完善。','x',7300]
+ ...course.map((c,i)=>[c.name,c.lead,i+1,7600]),
+ ['一个人的智慧，<br>整个企业的生产力。','带一个问题来。选一个方向，<br>带一份能继续用的初稿回去。','x',7300]
 ];
 let index=0,elapsed=0,playing=false,clock=0,prev=0,finished=false;
 const steps=$('.steps',tour),playBtn=$('#play');
@@ -1092,7 +1146,7 @@ function scene(i){
  const stage=$('#movie-content');
  stage.className='m'+(i===0||i===5?0:i-1);
  const label=i===0||i===5?$('.intro .overline').outerHTML:tag(i-1);
- const task=['','把判断依据整理成一张可复用的决策卡。','写一份能跟踪进度、能验收的任务单。','把你的真实观点，写成一段口播。','从周报里找出变化，定下要验证的行动。',''][i];
+ const task=i>0&&i<5?course[i-1].benefit+'。':'';
  const exercise=task?'<div class="tour-task">'+task+'</div>':'';
  const btn=i===5?'<button class="outline">查看实战样例</button>':i>0?'<button class="outline">进入课堂体验</button>':'';
  stage.innerHTML='<div class="scene"><div class="scene-copy">'+label+'<h2 class="'+(i===3||i===5?'long':'')+'">'+title+'</h2><p>'+desc+'</p>'+exercise+btn+'</div><div class="scene-art"><img class="art" src="'+img(picture)+'" alt=""></div></div>';
